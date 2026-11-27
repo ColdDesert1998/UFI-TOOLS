@@ -34,3 +34,8 @@ app/frontEnd/node_modules/*
 # JVM 崩溃/回放日志，不应进仓库
 hs_err_pid*.log
 replay_pid*.log
+
+# Android release signing material (never commit)
+*.jks
+*.keystore
+keystore.txt
